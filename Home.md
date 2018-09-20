@@ -1,6 +1,3 @@
 #   CASE STUDY   
-1.
-2.
-3.
-4.
+1.1.	Need statement:” Automatic Missile Launche
 
